@@ -84,6 +84,6 @@ src/main/java/br/com/akasha/
 
 ## Desenvolvimento
 
-Projeto desenvolvido como projeto de estudo do Bootcamp Java com IA, da DIO, com o objetivo de aplicar na prática os conceitos de padrões em Java e explorar os recursos do Spring Boot.
+Desenvolvido como projeto de estudo do Bootcamp Java com IA, da DIO, com o objetivo de aplicar na prática os conceitos de padrões em Java e explorar os recursos do Spring Boot.
 
 A implementação utiliza os padrões Factory Method e Strategy, além de injeção de dependências para organizar os componentes da aplicação.
